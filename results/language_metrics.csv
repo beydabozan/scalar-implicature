@@ -1,0 +1,25 @@
+Language,model,accuracy
+English,GPT-5 mini,0.629
+English,gpt-oss-120b,0.8
+English,Claude Opus 4.8,0.8
+English,Claude Haiku 4.5,0.686
+English,Llama 4 Scout,0.686
+English,Mistral Small 4,0.857
+English,Gemini 3.5 Flash,0.914
+English,Aya Expanse 32B,0.829
+English,Deepseek-R1,0.886
+English,gpt-oss-20b,0.771
+English,Gemma 4-31b,0.743
+English,Llama 3.3 70B,0.714
+Turkish,GPT-5 mini,0.486
+Turkish,gpt-oss-120b,0.543
+Turkish,Claude Opus 4.8,0.514
+Turkish,Claude Haiku 4.5,0.543
+Turkish,Llama 4 Scout,0.543
+Turkish,Mistral Small 4,0.371
+Turkish,Gemini 3.5 Flash,0.686
+Turkish,Aya Expanse 32B,0.6
+Turkish,Deepseek-R1,0.543
+Turkish,gpt-oss-20b,0.457
+Turkish,Gemma 4-31b,0.686
+Turkish,Llama 3.3 70B,0.571

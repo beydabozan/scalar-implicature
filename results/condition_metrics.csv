@@ -1,0 +1,25 @@
+Inference_Type,model,accuracy
+implicature,GPT-5 mini,0.381
+implicature,gpt-oss-120b,0.571
+implicature,Claude Opus 4.8,0.524
+implicature,Claude Haiku 4.5,0.524
+implicature,Llama 4 Scout,0.5
+implicature,Mistral Small 4,0.476
+implicature,Gemini 3.5 Flash,0.762
+implicature,Aya Expanse 32B,0.619
+implicature,Deepseek-R1,0.667
+implicature,gpt-oss-20b,0.548
+implicature,Gemma 4-31b,0.571
+implicature,Llama 3.3 70B,0.548
+entailment,GPT-5 mini,0.821
+entailment,gpt-oss-120b,0.821
+entailment,Claude Opus 4.8,0.857
+entailment,Claude Haiku 4.5,0.75
+entailment,Llama 4 Scout,0.786
+entailment,Mistral Small 4,0.821
+entailment,Gemini 3.5 Flash,0.857
+entailment,Aya Expanse 32B,0.857
+entailment,Deepseek-R1,0.786
+entailment,gpt-oss-20b,0.714
+entailment,Gemma 4-31b,0.929
+entailment,Llama 3.3 70B,0.786

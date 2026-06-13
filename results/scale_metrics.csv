@@ -1,0 +1,25 @@
+Scale_Class,model,accuracy
+closed,GPT-5 mini,0.614
+closed,gpt-oss-120b,0.727
+closed,Claude Opus 4.8,0.727
+closed,Claude Haiku 4.5,0.705
+closed,Llama 4 Scout,0.705
+closed,Mistral Small 4,0.682
+closed,Gemini 3.5 Flash,0.886
+closed,Aya Expanse 32B,0.795
+closed,Deepseek-R1,0.795
+closed,gpt-oss-20b,0.75
+closed,Gemma 4-31b,0.818
+closed,Llama 3.3 70B,0.75
+open,GPT-5 mini,0.462
+open,gpt-oss-120b,0.577
+open,Claude Opus 4.8,0.538
+open,Claude Haiku 4.5,0.462
+open,Llama 4 Scout,0.462
+open,Mistral Small 4,0.5
+open,Gemini 3.5 Flash,0.654
+open,Aya Expanse 32B,0.577
+open,Deepseek-R1,0.577
+open,gpt-oss-20b,0.385
+open,Gemma 4-31b,0.538
+open,Llama 3.3 70B,0.462
